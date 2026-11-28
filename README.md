@@ -2,10 +2,12 @@ Font : Nunito https://fonts.google.com/specimen/Nunito
 
 Farby : https://imagecolorpicker.com/en/user/shared-palette#link=PP4yycxgjpMyb82pWwOVwA
 
-HLAVNA stranka : https://daukou.github.io/GlobeSchool/
+Trello : https://trello.com/b/TdY069ut/globeschool
 
-FIGMA stranka : https://daukou.github.io/GlobeSchool/figma.html
+Hlavna stranka : https://daukou.github.io/GlobeSchool/
 
-DAUKO stranka : https://daukou.github.io/GlobeSchool/dauko.html
+Figma stranka : https://daukou.github.io/GlobeSchool/figma.html
 
-MARKO stranka : https://daukou.github.io/GlobeSchool/marko.html
+Dauko stranka : https://daukou.github.io/GlobeSchool/dauko.html
+
+Marko stranka : https://daukou.github.io/GlobeSchool/marko.html
